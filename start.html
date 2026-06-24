@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Shairad Game Guide</title>
+
+</head>
+
+<body>
+
+<script>
+
+let user = localStorage.getItem("user");
+
+if(user){
+
+// اگر قبلا ثبت نام کرده
+window.location.href="login.html";
+
+}
+
+else{
+
+// اگر ثبت نام نکرده
+window.location.href="register.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
