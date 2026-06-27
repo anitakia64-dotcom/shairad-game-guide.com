@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Login</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:tahoma;
+background:linear-gradient(135deg,#111,#0066ff);
+}
+
+.box{
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+color:white;
+text-align:center;
+width:250px;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+}
+
+button{
+background:#00ff99;
+color:black;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>🔓 ورود</h2>
+
+<input id="user" placeholder="نام کاربری">
+<input id="pass" type="password" placeholder="رمز عبور">
+
+<button onclick="login()">ورود</button>
+
+</div>
+
+<script>
+
+function login(){
+
+let user = document.getElementById("user").value;
+let pass = document.getElementById("pass").value;
+
+/* اطلاعات ذخیره شده */
+let savedUser = localStorage.getItem("user");
+let savedPass = localStorage.getItem("pass");
+
+if(user === savedUser && pass === savedPass){
+
+alert("✔ خوش آمدی 😎");
+window.location.href="choose.html";
+
+}
+else{
+
+alert("❌ نام کاربری یا رمز اشتباه است");
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

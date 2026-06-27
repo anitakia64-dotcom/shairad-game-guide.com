@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Register</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:tahoma;
+background:linear-gradient(135deg,#0066ff,#00ff99);
+}
+
+.box{
+background:rgba(0,0,0,0.7);
+padding:25px;
+border-radius:15px;
+color:white;
+text-align:center;
+width:250px;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+}
+
+button{
+background:#00ff99;
+color:black;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>📝 ثبت نام</h2>
+
+<input id="user" placeholder="نام کاربری">
+<input id="pass" type="password" placeholder="رمز عبور">
+
+<button onclick="register()">ثبت نام</button>
+
+</div>
+
+<script>
+
+function register(){
+
+let user = document.getElementById("user").value;
+let pass = document.getElementById("pass").value;
+
+if(!user || !pass){
+alert("❌ همه فیلدها را پر کن");
+return;
+}
+
+/* ذخیره واقعی‌تر */
+localStorage.setItem("user", user);
+localStorage.setItem("pass", pass);
+
+alert("ثبت نام موفق 😎");
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

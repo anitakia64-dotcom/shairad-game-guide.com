@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Shairad Game Guide</title>
+
+<style>
+
+body{
+
+margin:0;
+font-family:tahoma;
+background:#000;
+color:white;
+text-align:center;
+
+}
+
+
+/* منو */
+
+.menu{
+
+background:white;
+padding:15px;
+
+display:flex;
+justify-content:center;
+gap:15px;
+
+border-radius:0 0 20px 20px;
+
+}
+
+
+.menu a{
+
+color:black;
+text-decoration:none;
+font-size:18px;
+
+}
+
+
+
+/* عنوان */
+
+h1{
+
+color:#00ff99;
+font-size:40px;
+text-shadow:0 0 15px #00ff99;
+
+}
+
+
+
+/* سرچ */
+
+#search{
+
+padding:12px;
+
+width:260px;
+
+border-radius:10px;
+
+border:none;
+
+margin:20px;
+
+}
+
+
+
+
+/* کارت ها */
+
+.game{
+
+background:#222;
+
+width:300px;
+
+margin:20px auto;
+
+padding:25px;
+
+border-radius:20px;
+
+opacity:0;
+
+animation:show 1s forwards;
+
+}
+
+
+
+
+.game:nth-of-type(1){
+
+animation-delay:.2s;
+
+}
+
+
+.game:nth-of-type(2){
+
+animation-delay:.5s;
+
+}
+
+
+.game:nth-of-type(3){
+
+animation-delay:.8s;
+
+}
+
+
+
+
+@keyframes show{
+
+from{
+
+opacity:0;
+
+transform:translateY(80px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+
+.rank{
+
+color:#ffcc00;
+
+font-size:18px;
+
+}
+
+
+
+
+button{
+
+background:#00cc66;
+
+color:white;
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+font-size:16px;
+
+}
+
+
+
+button:hover{
+
+background:#0066ff;
+
+}
+
+
+
+a{
+
+text-decoration:none;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="menu">
+
+<a href="index.html">🏠 خانه</a>
+
+<a href="roblox.html">🔴 Roblox</a>
+
+<a href="minecraft.html">🧱 Minecraft</a>
+
+<a href="fc.html">⚽ FC</a>
+
+<a href="download.html">⬇️ دانلود</a>
+
+</div>
+
+
+
+
+<h1>
+🎮 Shairad Game Guide
+</h1>
+
+
+<p>
+رتبه بندی بازی ها 🏆
+</p>
+
+
+
+
+<input id="search" placeholder="🔍 جستجوی بازی..." onkeyup="searchGame()">
+
+
+
+
+
+
+<div class="game">
+
+<h2>🔴 Roblox</h2>
+
+<p class="rank">
+⭐ امتیاز: 9.5/10
+</p>
+
+<p>
+🏆 رتبه: #1
+</p>
+
+<a href="roblox-download.html">
+
+<button>
+دانلود Roblox
+</button>
+
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="game">
+
+<h2>🧱 Minecraft</h2>
+
+<p class="rank">
+⭐ امتیاز: 9/10
+</p>
+
+<p>
+🏆 رتبه: #2
+</p>
+
+<a href="minecraft-download.html">
+
+<button>
+دانلود Minecraft
+</button>
+
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="game">
+
+<h2>⚽ FC</h2>
+
+<p class="rank">
+⭐ امتیاز: 8.8/10
+</p>
+
+<p>
+🏆 رتبه: #3
+</p>
+
+<a href="fc-download.html">
+
+<button>
+دانلود FC
+</button>
+
+</a>
+
+</div>
+
+
+
+
+
+
+<script>
+
+function searchGame(){
+
+let input=document
+.getElementById("search")
+.value
+.toLowerCase();
+
+
+let games=document
+.getElementsByClassName("game");
+
+
+for(let i=0;i<games.length;i++){
+
+
+if(games[i].innerText.toLowerCase().includes(input)){
+
+
+games[i].style.display="block";
+
+
+}
+
+else{
+
+
+games[i].style.display="none";
+
+
+}
+
+
+}
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
